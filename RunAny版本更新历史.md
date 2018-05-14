@@ -1,5 +1,16 @@
 # 感谢更新RunAny到最新版本！
 
+## 【RunAny】 v5.3
++ 选中文件后可以直接添加到RunAny菜单中（按住Ctrl键可以添加到具体位置）
++ 新增磁力链接一键下载
++ 菜单树添加、编辑项使用全界面控件，不用手打热键和Tab、竖|，清晰方便
++ 新增Everything自动关闭选项
++ 新增发送热键功能
+* RunAny默认排除掉Everything回收站文件列表
+* 初始化时不再把桌面所有子目录exe加入RunAny
+* 优化RunAnyConfig.ini本地绿色化配置
+* 优化提示信息和初始菜单内容
+
 ## 【RunAny】 v5.2
 * 现在RunAny发现Everything没有权限、未创建索引时将最长等待30秒(感谢skystar提出问题)
 
