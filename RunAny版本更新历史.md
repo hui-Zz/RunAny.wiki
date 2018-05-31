@@ -1,9 +1,13 @@
 # RunAny已更新最新版本！感谢你的使用和支持！
 
-# 新版演示图片：
+## RunAny菜单多种使用方式：
 <img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny菜单多种使用方式.gif" alt="RunAny菜单多种使用方式">
+
+## RunAny一键直达功能：
 <img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny一键直达功能.gif" alt="RunAny一键直达功能">
-<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny短语和热键映射功能.gif" alt="RunAny短语和热键映射功能.gif">
+
+## RunAny短语和热键映射功能：
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny短语和热键映射功能.gif" alt="RunAny短语和热键映射功能">
 
 ## 【RunAny】v5.3.7 正式版
 
