@@ -1,5 +1,10 @@
 # RunAny已更新最新版本！感谢你的使用和支持！
 
+## 【RunAny】v5.3.9 正式版
++ 增加插件管理功能
++ 增加插件：RunAny菜单自动透明、鼠标中键自由拖拽窗口、定时提醒休息时间
++ 一键网址和搜索支持用非默认浏览器打开
+
 ## RunAny菜单多种使用方式：
 <img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny菜单多种使用方式.gif" alt="RunAny菜单多种使用方式">
 
