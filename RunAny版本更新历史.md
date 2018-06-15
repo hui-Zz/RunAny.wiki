@@ -3,6 +3,7 @@
 ## 【RunAny】v5.4 正式版
 + 增加插件管理功能
 + 增加插件：RunAny菜单自动透明、鼠标中键自由拖拽窗口、定时提醒休息时间
+  + 插件自动检测RunPlugins下所有ahk文件和子目录下同名ahk，如\RunPlugins\a.ahk和\RunPlugins\abc\abc.ahk
 + 一键网址和搜索支持用非默认浏览器打开
 + （增加一个隐藏配置JumpSearch=1可以跳过批量搜索的确认弹窗）
 
