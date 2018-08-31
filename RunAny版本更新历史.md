@@ -1,6 +1,6 @@
 # RunAny已更新最新版本！感谢你的使用和支持！
 
-## 【RunAny】v5.5 Beta 
+## 【RunAny】v5.5.0
 + 使用自定义软件打开菜单内不同后缀的文件(合并原来TC打开目录功能)
   + 如设置文件后缀：`txt`打开方式为`notepad2.exe`，则RunAny菜单中所有txt文件，默认将以notepad2打开而不是系统默认打开方式
   + 特殊后缀：`folder` 打开方式为`TotalCMD64.exe /O /S`，就实现原来用TC打开RunAny菜单中目录的功能
