@@ -1,5 +1,20 @@
 # RunAny已更新最新版本！感谢你的使用和支持！
 
+## 【RunAny】插件功能
++ ResourcesExtract提取生成RunAny菜单中的所有EXE程序图标，加快菜单启动50%以上速度
++ 文本函数功能：文本多行合并,文本替换,文本格式化,文本排序
++ 窗口函数功能：窗口居中,窗口置顶,窗口置顶时透明,窗口透明化,窗口最大化显示,窗口改变大小,窗口边角置顶观影
+
+## 【RunAny】v5.5.3
++ 菜单显示选中的文字信息提示，点击复制到剪贴板(可在设置中隐藏)
+  隐藏配置ShowGetZzLen=30为默认截取信息长度
++ 新增隐藏配置HideMenuAppIcon，在指定菜单内禁用EXE图标
++ 新增隐藏配置ClipWaitApp
+  设置哪些配合ClipWaitTime剪贴板等待时间生效的应用
+
+## 【RunAny】v5.5.2 RunAny一键公式计算
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny公式计算.gif" alt="RunAny公式计算">
+
 ## 【RunAny】v5.5.0
 + 使用自定义软件打开菜单内不同后缀的文件(合并原来TC打开目录功能)
   + 如设置文件后缀：`txt`打开方式为`notepad2.exe`，则RunAny菜单中所有txt文件，默认将以notepad2打开而不是系统默认打开方式，绿色软件运行生态闭环！不用头疼文件关联绿色软件问题
