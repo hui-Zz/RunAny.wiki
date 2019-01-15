@@ -1,5 +1,5 @@
 ## 快速启动软件方式
-* [分类菜单启动](https://github.com/hui-Zz/RunAny/wiki#menuCategoryRun)
+* [分类菜单启动(键鼠)](https://github.com/hui-Zz/RunAny/wiki#menuCategoryRun)
 * [全局热键启动](https://github.com/hui-Zz/RunAny/wiki#menuHotKeyRun)
 * [热字符串启动](https://github.com/hui-Zz/RunAny/wiki#menuHotStringRun)
 
