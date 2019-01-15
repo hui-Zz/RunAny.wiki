@@ -43,6 +43,7 @@
 
 如：`-影音(&Video)|avi mkv mp4 rm rmvb flv wmv swf` 
 选中视频文件按<kbd>\`</kbd>只弹出`影音(&Video)`分类内容，多款播放软件选择使用
+> (如果后缀菜单中只有一款软件，那选中对应后缀文件后按<kbd>\`</kbd>将一键用该软件打开文件)
 
 <img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny菜单多种使用方式.gif" alt="RunAny菜单多种使用方式">
 
