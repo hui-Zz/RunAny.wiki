@@ -7,6 +7,8 @@
 * 修复ObjReg插件中无路径没有处理,识别为系统自带软件的问题
 * 解决程序参数有竖杠|时冲突
 
+![RunAny相对路径功能演示](https://user-images.githubusercontent.com/9458347/59320042-69bc2d80-8cff-11e9-9222-7bef2ad563b6.gif)
+
 ## 【RunAny】v5.5.8
 1. 按住<kbd>Ctrl</kbd>打开软件会打开软件所在的目录
 2. **按住<kbd>Shift</kbd>键打开软件快速直接跳转到编辑该菜单项**
