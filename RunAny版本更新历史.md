@@ -57,7 +57,7 @@
 ## 【RunAny】v5.5.1 ~ v5.5.4
 RunAny一键公式计算
 
-<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny公式计算.gif" alt="RunAny公式计算">
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/logic/help/RunAny公式计算.gif" alt="RunAny公式计算">
 
 + 菜单显示选中的文字信息提示，点击复制到剪贴板(可在设置中隐藏)
 
@@ -101,13 +101,13 @@ RunAny一键公式计算
 + （增加一个隐藏配置JumpSearch=1可以跳过批量搜索的确认弹窗）
 
 ## RunAny菜单多种使用方式：
-<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny菜单多种使用方式.gif" alt="RunAny菜单多种使用方式">
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/logic/help/RunAny菜单多种使用方式.gif" alt="RunAny菜单多种使用方式">
 
 ## RunAny一键直达功能：
-<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny一键直达功能.gif" alt="RunAny一键直达功能">
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/logic/help/RunAny一键直达功能.gif" alt="RunAny一键直达功能">
 
 ## RunAny短语和热键映射功能：
-<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/master/help/RunAny短语和热键映射功能.gif" alt="RunAny短语和热键映射功能">
+<img src="https://raw.githubusercontent.com/hui-Zz/RunAny/logic/help/RunAny短语和热键映射功能.gif" alt="RunAny短语和热键映射功能">
 
 ## 【RunAny】v5.3.7 正式版
 
