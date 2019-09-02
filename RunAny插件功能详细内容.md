@@ -1,9 +1,10 @@
 # 独立运行插件脚本
-| 插件文件           | 插件分类       | 插件功能                 |
-| ------------------ | -------------- | ------------------------ |
-| huiZz_MButton.ahk  | 独立功能插件   | 鼠标中键任意位置拖拽窗口 |
-| huiZz_RestTime.ahk | 独立功能插件   | 定时提醒休息时间         |
-| RunAny_Menu.ahk    | RunAny辅助插件 | 透明化RunAny菜单主体     |
+| 插件文件            | 插件分类       | 插件功能                 |
+| ------------------- | -------------- | ------------------------ |
+| huiZz_MButton.ahk   | 独立功能插件   | 鼠标中键任意位置拖拽窗口 |
+| huiZz_RestTime.ahk  | 独立功能插件   | 定时提醒休息时间         |
+| RunAny_Menu.ahk     | RunAny辅助插件 | 透明化RunAny菜单主体     |
+| huiZz_InputEnCn.ahk | 独立功能插件   | 自定义程序自动中英输入法  |
 
 # ObjReg插件脚本嵌入RunAny菜单
 以下ObjReg插件需要先下载RunAny_ObjReg.ahk，注册到RunAny之后实现功能
