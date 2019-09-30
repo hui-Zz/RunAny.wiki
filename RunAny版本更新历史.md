@@ -1,6 +1,6 @@
 # RunAny已更新最新版本！感谢你的使用和支持！
 
-### 📢 由于最新版Windows Defender又又抽风误杀Ahk2Exe编译方式的RunAny.exe，所以从RunAny5.6.6版本开始不再编译exe，采用AutoHotkey.exe改名+调用RunAny.ahk的形式，不会影响任何功能使用。另外，以后手动更新只需要覆盖RunAny.ahk文件即可
+### 📢 由于最新版Windows Defender又又抽风误杀Ahk2Exe编译方式的RunAny.exe，所以从RunAny5.6.6版本开始不再编译exe，采用AutoHotkey.exe改名+调用RunAny.ahk的形式，不会影响任何功能使用。另外，以后手动只需要更新RunAny.ahk文件即可
 > （如有需要编译版，安装AutoHotkey后在Compiler目录运行命令：Ahk2Exe.exe /in "RunAny.ahk脚本路径" /icon "编译图标路径"）
 
 ## 【RunAny】v5.6.6 ~ v5.6.7
