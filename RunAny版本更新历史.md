@@ -7,6 +7,17 @@
 
 ---
 
+## 【RunAny】v5.6.8
++ 精简了实用配置文件等，移到了在线网页文档，方便以后实时更新，总体积到5.46MB
++ 增加：ObjReg插件点击“插件说明”按钮跳转到说明文档网页
++ 设置中“隐藏失效项”隐藏RunAny菜单中失效的快捷方式
++ RunAny默认支持过滤掉scoop的目录shims同名exe
+* 没安装AHK环境时编辑插件用记事本方式打开脚本
+* 修复了同时使用多个RunAny时的自动重启问题
+* 选中文字打开菜单会显示带有%getZz%和%s的菜单项
+* 修复码云gitee文本导致插件下载界面乱码问题
+
+
 ## 【RunAny】v5.6.6 ~ v5.6.7
 
 由于最新版Windows Defender又又抽风误杀Ahk2Exe编译方式的RunAny.exe，所以从RunAny5.6.6版本开始不再编译exe，采用AutoHotkey.exe改名+调用RunAny.ahk的形式，不会影响任何功能使用。另外，以后手动只需要更新RunAny.ahk文件即可
